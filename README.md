@@ -1,9 +1,9 @@
 <h1 align="center">Hi , I'm JEYAKARTHIKEYAN </h1>
 <h3 align="center">
- Full Stack Web Developer | Passionate Problem Solver | Building 
+ | Passionate Problem Solver | Building 
 Modern Web Experiences
 </h3>
-<p align="center">
+<p align="cente AI & ML Developerr">
 <img src="https://readme-typing-svg.herokuapp.com?
 font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=
 true&width=800&lines=Full+Stack+Web+Developer;JavaScript+%7C+React+
@@ -12,12 +12,11 @@ wesome!" />
 </p>
 ---
 ## About Me
-- I'm a *Full Stack Web Developer* passionate about creating 
-responsive and user-friendly web applications.
+- I'm a  AI & ML Developer passionate about creating 
+responsive and user-friendly AI applications.
 - I enjoy turning ideas into real-world projects.
-- Currently learning **Next.js, TypeScript, and Cloud 
-Technologies**.
-- Open to collaborating on exciting web development and open-
+- Currently learning LLMs , RAG based applications .
+- Open to collaborating on exciting AI development and open-
 source projects.
 - Always exploring modern technologies and best development 
 practices.
@@ -25,7 +24,7 @@ practices.
 useful applications.**
 ---
 ## Connect With Me <p align="left">
-<a href="[LinkedIn URL]">
+<a href="[www.linkedin.com/in/jeyakarthikeyan-m]">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-
 the-badge&logo=linkedin"/>
 </a>
@@ -33,7 +32,7 @@ the-badge&logo=linkedin"/>
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-
 the-badge&logo=vercel"/>
 </a>
-<a href="mailto:[Email Address]">
+<a href="mailto:[jeyakarthikeyanm221@gmail.com]">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-
 badge&logo=gmail"/>
 </a>
@@ -46,76 +45,52 @@ i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,firebase,
 tailwind,bootstrap,git,github,vscode,figma,postman,npm,vite"/>
 </p>
 ---
-# Featured Projects
-## Portfolio Website
-Modern personal portfolio showcasing projects, skills, and 
-experience. *Tech Stack*
-HTML CSS JavaScript React
- Live Demo: [Portfolio URL]
- Repository: [GitHub Repository]
----
-## E-Commerce Website
-A responsive online shopping platform with authentication and cart 
-functionality.
-*Tech Stack*
-React Node.js Express MongoDB
- Live Demo: [Project URL]
- Repository: [GitHub Repository]
----
-## Task Management App
-A productivity application to organize daily tasks with 
-authentication.
-*Tech Stack*
-React Firebase Tailwind CSS
- Live Demo: [Project URL]
- Repository: [GitHub Repository]
----
 # GitHub Stats <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?
-username=[GitHubUsername]&show_icons=true&theme=tokyonight&hide_bord
+username=[JEYAKARTHIKEYAN-M]&show_icons=true&theme=tokyonight&hide_bord
 er=true"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/
 top-langs/?
-username=[GitHubUsername]&layout=compact&theme=tokyonight&hide_borde
+username=[JEYAKARTHIKEYAN-M]&layout=compact&theme=tokyonight&hide_borde
 r=true"/>
 </p>
 ---
 # GitHub Streak
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?
-user=[GitHubUsername]&theme=tokyonight&hide_border=true"/>
+user=[JEYAKARTHIKEYAN-M]&theme=tokyonight&hide_border=true"/>
 </p>
 ---
 # Contribution Graph
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?
-username=[GitHubUsername]&theme=tokyo-night"/>
+username=[JEYAKARTHIKEYAN-M]&theme=tokyo-night"/>
 </p>
 ---
 # GitHub Trophies
 <p align="center"> <img src="https://github-profile-trophy.vercel.app/?
-username=[GitHubUsername]&theme=tokyonight&no-frame=true&margin-
+username=[JEYAKARTHIKEYAN-M]&theme=tokyonight&no-frame=true&margin-
 w=10"/>
 </p>
 ---
 # 🛠️ Currently Working On
-- Building full-stack web applications.
+- Building AI applications.
 - Learning advanced React ecosystem.
 - Exploring cloud deployment and DevOps.
 - Improving responsive UI/UX design.
 ---
 # Currently Learning
-- TypeScript
-- Next.js
+- Lang chain
+- Python
 - Docker
 - AWS
 - System Design
 - Backend Architecture
 ---
-# Goals for 2025
+# Goals for 2026
 - Contribute to Open Source
 - Build SaaS Applications
-- Master Full Stack Development
+- Master RAG  Development
 - Learn Cloud Computing
 - Grow My Developer Portfolio
 ---
